@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb.bak
+
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Large or private data (ADNI scans must not be shared publicly)
+data/ADNI/ADNI_2Yr_15T_quick_preprocessed/*
+data/ADNI/ADNI_2Yr_3T_preprocessed/*
+!data/ADNI/**/.gitkeep
+
+# Original notebooks (local reference only)
+reference/
+
+# Model weights
+output/models/*.pt
+
+# Participant-level ADNI data (not redistributable under the ADNI data use agreement)
+data/ADNI/ADNI_tables/
+output/splits/
+
+# Helper script used only to shrink notebook images
+shrink_notebooks.py
