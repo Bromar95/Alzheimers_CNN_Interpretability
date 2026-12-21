@@ -1,0 +1,7 @@
+,"Deletion, gray fill (median AUC / random, lower = better)","Deletion, blurred fill (median AUC / random, lower = better)","Sanity, classifier randomized (rho, lower = better)","Sanity, all layers randomized (rho, lower = better)","Watermark enrichment, photo 4 (1 = size only)",Mean agreement with the other 5 methods
+Sensitivity,0.67,0.91,0.31,0.06,0.41,0.26
+Guided backprop,0.48,0.45,0.99,0.18,0.52,0.27
+SmoothGrad,0.7,0.66,0.79,0.41,0.36,0.35
+Integrated Gradients,0.69,0.99,0.45,0.3,0.69,0.24
+Occlusion,1.46,1.35,0.01,-0.03,1.56,0.1
+Grad-CAM,0.8,0.88,0.28,0.09,0.0,0.34
